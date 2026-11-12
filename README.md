@@ -74,6 +74,7 @@ We appreciate the open-source community for their valuable code and efforts.
 - [GERM](https://github.com/MAGICS-LAB/GERM)
 - [EM_PT](https://github.com/shivamag125/EM_PT)
 - [EasyR1](https://github.com/hiyouga/EasyR1)
+- [verl](https://github.com/verl-project/verl)
 
 ## Citation
 If you use FROST in your work, please kindly cite it:
